@@ -1,0 +1,77 @@
+import { SkillCategory } from '@/types/content';
+
+export const skills: SkillCategory[] = [
+  {
+    category: 'AI & Machine Learning',
+    skills: [
+      'Machine Learning',
+      'Deep Learning',
+      'PyTorch',
+      'Scikit-learn',
+      'NLP',
+      'Computer Vision',
+      'Contrastive Learning',
+      'Fairness in ML',
+      'Model Evaluation',
+      'Feature Engineering',
+    ],
+  },
+  {
+    category: 'AI Engineering',
+    skills: [
+      'OpenAI API',
+      'LangChain',
+      'Pinecone',
+      'RAG Systems',
+      'LLMOps',
+      'Prompt Engineering',
+      'Vector Databases',
+      'Embeddings',
+      'AI Agent Frameworks',
+      'Model Deployment',
+    ],
+  },
+  {
+    category: 'Cloud Engineering',
+    skills: [
+      'AWS',
+      'Terraform',
+      'CI/CD',
+      'Serverless Architectures',
+      'Cloud Infrastructure',
+      'DevOps Practices',
+      'Docker',
+      'GitHub Actions',
+      'AWS Lambda',
+      'DynamoDB',
+    ],
+  },
+  {
+    category: 'Software Engineering',
+    skills: [
+      'React',
+      'TypeScript',
+      'Next.js',
+      'Node.js',
+      'Python',
+      'REST APIs',
+      'System Design',
+      'Technical Leadership',
+      'Product Development',
+      'Testing & QA',
+    ],
+  },
+  {
+    category: 'Research',
+    skills: [
+      'Literature Review',
+      'Experimental Design',
+      'Academic Writing',
+      'Responsible AI',
+      'AI Governance',
+      'Trustworthy ML',
+      'Quantitative Methods',
+      'Data Analysis',
+    ],
+  },
+];
